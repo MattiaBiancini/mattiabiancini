@@ -270,7 +270,7 @@ const about = {
       {
         title: "Smalltalk",
         description: <>Skilled in SmallTalk programming, with a focus on OOP, using Glamorous Toolkit as IDE</>,
-        icon: "java",
+        icon: "smalltalk",
       },
       {
         title: "MySQL",

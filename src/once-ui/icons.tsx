@@ -43,6 +43,8 @@ import { FaDiscord, FaGithub, FaGitlab, FaLinkedin, FaXTwitter } from "react-ico
 
 import { IoWaterOutline } from "react-icons/io5";
 
+import { SiClaude } from "react-icons/si";
+
 import { 
   DiJava,
   DiPython,
@@ -52,23 +54,16 @@ import {
   DiJsBadge,
 } from "react-icons/di";
 
-const ClaudeIcon: IconType = ({ size = 24, color, ...rest }) => (
-  <svg
-    {...rest}
-    width={size}
-    height={size}
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      clipRule="evenodd"
-      d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"
-      fill={color ?? "#D97757"}
-      fillRule="evenodd"
-    />
-  </svg>
-);
+import { GenIcon } from "react-icons";
+
+export const SmalltalkIcon = GenIcon({
+  tag: "svg",
+  attr: { viewBox: "0 0 24 24" },
+  child: [
+    { tag: "path", attr: { d: "M3 2h12a2 2 0 0 1 2 2v5h-6a3 3 0 0 0-3 3v2H7l-4 3v-3a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" }, child: [] },
+    { tag: "path", attr: { d: "M11 10h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z" }, child: [] },
+  ],
+});
 
 export const iconLibrary: Record<string, IconType> = {
   chevronUp: HiChevronUp,
@@ -114,7 +109,8 @@ export const iconLibrary: Record<string, IconType> = {
   android: DiAndroid,
   docker: DiDocker,
   javascript: DiJsBadge,
-  claude: ClaudeIcon,
+  claude: SiClaude,
+  smalltalk: SmalltalkIcon,
   gitlab: FaGitlab,
   phone: HiOutlinePhone,
 };
