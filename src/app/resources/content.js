@@ -16,7 +16,7 @@ const person = {
 
 const social = [
   // Links are automatically displayed.
-  // Import new icons in /once-ui/icons.ts
+  // Import new icons in /once-ui/icons.tsx
   {
     name: "GitHub",
     icon: "github",

@@ -52,6 +52,32 @@ import {
   DiJsBadge,
 } from "react-icons/di";
 
+const ClaudeIcon: IconType = ({ size = 24, color, ...rest }) => (
+  <svg
+    {...rest}
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      stroke={color ?? "currentColor"}
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      d="M2 12c0 5.523 4.477 10 10 10s10-4.477 10-10-4.477-10-10-10S2 6.477 2 12Z"
+    />
+    <circle cx="12" cy="12" r="3" fill={color ?? "currentColor"} />
+    <path
+      stroke={color ?? "currentColor"}
+      strokeWidth={2}
+      strokeLinecap="round"
+      d="M12 6l2.5 2.5M12 6l-2.5 2.5"
+    />
+  </svg>
+);
+
 export const iconLibrary: Record<string, IconType> = {
   chevronUp: HiChevronUp,
   chevronDown: HiChevronDown,
@@ -96,6 +122,7 @@ export const iconLibrary: Record<string, IconType> = {
   android: DiAndroid,
   docker: DiDocker,
   javascript: DiJsBadge,
+  claude: ClaudeIcon,
   gitlab: FaGitlab,
   phone: HiOutlinePhone,
 };
