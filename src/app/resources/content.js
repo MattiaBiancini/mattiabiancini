@@ -263,6 +263,16 @@ const about = {
         icon: "python",
       },
       {
+        title: "Prompt Engineering",
+        description: <>Experienced in Prompt Engineering, with a focus on agent, skill and mcp, using claude code and open weight LLMs</>,
+        icon: "claude",
+      },
+      {
+        title: "Smalltalk",
+        description: <>Skilled in SmallTalk programming, with a focus on OOP, using Glamorous Toolkit as IDE</>,
+        icon: "java",
+      },
+      {
         title: "MySQL",
         description: <>Skilled in MySQL database management and query optimization.</>,
         icon: "mysql",
