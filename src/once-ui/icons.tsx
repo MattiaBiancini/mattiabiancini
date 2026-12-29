@@ -62,18 +62,10 @@ const ClaudeIcon: IconType = ({ size = 24, color, ...rest }) => (
     xmlns="http://www.w3.org/2000/svg"
   >
     <path
-      stroke={color ?? "currentColor"}
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      d="M2 12c0 5.523 4.477 10 10 10s10-4.477 10-10-4.477-10-10-10S2 6.477 2 12Z"
-    />
-    <circle cx="12" cy="12" r="3" fill={color ?? "currentColor"} />
-    <path
-      stroke={color ?? "currentColor"}
-      strokeWidth={2}
-      strokeLinecap="round"
-      d="M12 6l2.5 2.5M12 6l-2.5 2.5"
+      clipRule="evenodd"
+      d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"
+      fill={color ?? "#D97757"}
+      fillRule="evenodd"
     />
   </svg>
 );
