@@ -9,7 +9,7 @@ const person = {
   role: "Computer Science Student",
   avatar: "/images/avatar.png",
   email: "biancinimattia14@gmail.com",
-  location: "Milan/Italy", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  location: "Lugano/Switzerland", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   phone: "+39 3884025444",
   languages: [], // optional: Leave the array empty if you don't want to display languages
 };
@@ -107,7 +107,7 @@ const about = {
       {
         company: "Open Reply",
         timeframe: "November 2025 - Ottobre 2026",
-        role: "Full Stack Developer Intern",
+        role: "Full Stack Developer and IT Consultant",
         description: (
           <>
             Using Liferay platform to develop and maintain web applications.
