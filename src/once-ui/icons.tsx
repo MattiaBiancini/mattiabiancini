@@ -43,14 +43,13 @@ import { FaDiscord, FaGithub, FaGitlab, FaLinkedin, FaXTwitter } from "react-ico
 
 import { IoWaterOutline } from "react-icons/io5";
 
-import { SiClaude } from "react-icons/si";
+import { SiClaude, SiDocker } from "react-icons/si";
 
 import { 
   DiJava,
   DiPython,
   DiMysql,
   DiAndroid,
-  DiDocker,
   DiJsBadge,
 } from "react-icons/di";
 
@@ -107,7 +106,7 @@ export const iconLibrary: Record<string, IconType> = {
   python: DiPython,
   mysql: DiMysql,
   android: DiAndroid,
-  docker: DiDocker,
+  docker: SiDocker,
   javascript: DiJsBadge,
   claude: SiClaude,
   smalltalk: SmalltalkIcon,
